@@ -1,0 +1,7 @@
+# Third-party download, not redistributed here
+catalyst-clarity-*.zip
+dinput8.dll
+nvngx_dlss.dll
+
+*.log
+*.o
